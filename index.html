@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pull the Light</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div id="stars"></div>
+  <div id="floorGlow"></div>
+
+  <!-- Rope SVG -->
+  <svg id="ropeCanvas">
+    <line id="ropeLine" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+
+  <!-- Bulb -->
+  <div id="bulbContainer">
+    <div class="ceiling-plate"></div>
+    <div class="ceiling-wire"></div>
+    <div class="bulb-wrap" id="bulbWrap">
+      <svg class="bulb-svg" viewBox="0 0 140 180" xmlns="http://www.w3.org/2000/svg">
+        <path class="bulb-glass"
+          d="M70 12 C38 12,14 38,14 68 C14 90,25 108,44 122
+             L48 136 L92 136 L96 122
+             C115 108,126 90,126 68 C126 38,102 12,70 12 Z"/>
+        <ellipse class="bulb-glow" cx="70" cy="70" rx="34" ry="36"/>
+        <line class="shine" x1="52" y1="44" x2="46" y2="62"/>
+        <line class="shine" x1="62" y1="39" x2="58" y2="54"/>
+        <line class="shine" x1="72" y1="37" x2="70" y2="52"/>
+        <rect x="46" y="136" width="48" height="9"  rx="3" fill="#888" stroke="#555" stroke-width="1.5"/>
+        <rect x="48" y="145" width="44" height="8"  rx="2" fill="#999" stroke="#666"/>
+        <rect x="50" y="153" width="40" height="7"  rx="2" fill="#aaa" stroke="#777"/>
+        <ellipse cx="70" cy="162" rx="13" ry="4.5" fill="#888" stroke="#555" stroke-width="1.5"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Rope grab ball -->
+  <div id="ropeBall"></div>
+
+  <div id="label">✦ Drag the rope ✦</div>
+  <div id="pullHint">↓ pull down to toggle</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
